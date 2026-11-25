@@ -80,7 +80,7 @@ This is NOT suitable for:
 ## Using in Production (Vercel, etc.)
 
 1. Set environment variable in your hosting platform:
-   - Vercel: Settings → Environment Variables → `NEXT_PUBLIC_DRAFT_PASSWORD`
+   - Vercel: Settings → Environment Variables → `DRAFT_PASSWORD`
    - Other platforms: Follow their env var documentation
 
 2. Redeploy:
@@ -97,7 +97,7 @@ This is NOT suitable for:
 
 ## Removing Password Protection
 
-1. Remove `NEXT_PUBLIC_DRAFT_PASSWORD` environment variable
+1. Remove `DRAFT_PASSWORD` environment variable
 2. Redeploy
 3. Draft projects return 404 again
 
@@ -105,7 +105,7 @@ This is NOT suitable for:
 
 ```bash
 # Set password
-echo "NEXT_PUBLIC_DRAFT_PASSWORD=testpass" > .env.local
+echo "DRAFT_PASSWORD=testpass" > .env.local
 
 # Rebuild
 npm run build
@@ -126,7 +126,7 @@ npm start
 
 **Q: Draft always shows 404?**
 
-- Verify `NEXT_PUBLIC_DRAFT_PASSWORD` is set
+- Verify `DRAFT_PASSWORD` is set
 - Check environment variable is visible to the build process
 - Rebuild the project
 

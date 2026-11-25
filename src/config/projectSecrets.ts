@@ -18,7 +18,7 @@ import "server-only";
  */
 
 const DEV_SECRETS: Record<string, string> = {
-  neuron: "123",
+  // neuron: "123",
 };
 
 export function envKeyFor(projectId: string): string {
