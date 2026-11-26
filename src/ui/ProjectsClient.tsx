@@ -214,7 +214,7 @@ function ProjectCard({
           <div className="max-w-full text-base mt-auto pt-2 border-t border-accent/10">
             <p className="sr-only">Tags for {name}:</p>
             <div className="flex flex-wrap gap-2 mt-3">
-              {tags.map((tag) => (
+              {tags.slice(0,4).map((tag) => (
                 <button
                   key={tag}
                   className="px-3 py-1 text-(--color-text-secondary) transition-all duration-200 hover:text-accent hover:bg-accent/10 active:bg-accent active:text-white active:font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent rounded-full text-xs font-medium border border-accent/20 hover:border-accent/50 active:border-accent uppercase tracking-widest"

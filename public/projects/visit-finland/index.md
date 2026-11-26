@@ -8,23 +8,27 @@ client: Finnish Tourism Board
 year: 2022
 link: https://visitfinland.com
 tags:
-  - design
-  - web
-  - mobile
-  - research
-  - figma
-published: false
+  - design system
+  - user interface design (UI)
+  - user experience design (UX)
+  - user research
+  - user testing
+  - usability testing
+published: true
 ---
 
 # Visit Finland
 
-## The Website
 
 Tourists are increasingly using the web as a source of travel inspiration and information. Visit Finland, operated by the Finnish Tourism Board, set a goal of making the country the top choice for mindful travellers. Environmental factors and conscious travelling – driven by well-being – are becoming more and more significant in travel. 
 
 We created a brand experience heavily rooted in senses that translates the unique gifts Finland, the happiest country in the world, can share with tourists. A co-creative design process and a scalable visual identity optimised for the digital environment fuel the new version of visitfinland.com – all completed in 1.5 years. The site has welcomed you through 9 languages, 3 B2B sites, and 5 campaign pages. 
 
 ![Hero Image](./vf-hero.jpg)
+
+## The Challenge
+
+How to create a strong and differentiated digital experience to attract and inspire international mindful travelers?
 
 ## Starting Point
 
