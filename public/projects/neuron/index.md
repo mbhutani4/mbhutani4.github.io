@@ -2,7 +2,7 @@
 id: neuron
 name: Nvidia Neuron
 published: true
-image: ./scania_Logistic_Company.jpg
+# image: ./scania_Logistic_Company.jpg
 description: A Portal for helping people manage their work, view their upcoming tasks, track deliveries and their work and explore history of work done any time in past.
 role: UX Researcher & Designer
 year: 2025
@@ -16,4 +16,4 @@ tags:
   - usability testing
 ---
 
-# Scania Logistics Portal
+# Nvidia Neuron

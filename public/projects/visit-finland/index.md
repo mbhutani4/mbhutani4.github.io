@@ -1,6 +1,6 @@
 ---
 id: visit-finland
-name: Visit Finland
+name: Tourism Website
 image: ./vf-hero.jpg
 description: Visit Finland, operated by the Finnish Tourism Board, set a goal of making the country the top choice for mindful travellers.
 role: Digital Product Designer
@@ -13,7 +13,7 @@ tags:
   - mobile
   - research
   - figma
-published: true
+published: false
 ---
 
 # Visit Finland
