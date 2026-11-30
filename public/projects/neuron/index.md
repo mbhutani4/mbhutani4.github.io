@@ -1,14 +1,16 @@
 ---
 id: neuron
-name: Nvidia Digital Twin
+name: NVIDIA Digital Twin
 published: true
 image: ./hero.jpg
-description: A Portal for helping people manage their work, view their upcoming tasks, track deliveries and their work and explore history of work done any time in past.
-role: UX Researcher & Designer
+description: Redefining the future of custom automation by creating a fully digital, simulation-ready ecosystem—bridging NVIDIA Omniverse, Accenture AI, and spatial computing to streamline how factories are designed, validated, and scaled.
+role: Lead UX Designer (AI, Spatial Computing & Multi-Platform Systems)
 year: 2025
-client: Nvidia (Accenture)
+client: Industrial Client
 tags:
-  - AI experience design
+  - Human-AI Interaction
+  - 3D Digital Twins
+  - Robotics Simulation
   - user experience design (UX)
   - user research
   - design system
@@ -20,18 +22,26 @@ tags:
 
 # Nvidia Digital Twin
 
-A transformative initiative, harnessing the power of NVIDIA Omniverse and Accenture AI to digitize an Industril Manufacturing client's end-to-end operations. Providing stakeholders with actionable insights through real-time digital twins, elevating decision-making and execution capabilities across projects.
+Redefining the future of custom automation by creating a fully digital, simulation-ready ecosystem—bridging NVIDIA Omniverse, Accenture AI, and spatial computing to streamline how factories are designed, validated, and scaled.
 
-## The Challenge
-Empower clients with state-of-the-art solutions, enhancing project quality and execution speed, strengthening client relationships & trust. PAI Orchestrator will seamlessly work with the client, enabling the automated creation, growth, & delivery of USD and SIM automation equipment in real-time, redefining how factories, lines, and equipment are designed, simulated, and optimized. Enable rapid high-detail prototyping and design validation from proven custom solutions. Elevate & differentiate Accenture & Industrial Manufacting company's standing as a pioneer in industrial digital transformation.
+## The Friction
+Custom industrial automation is traditionally bogged down by siloed tools, manual handoffs, and slow physical prototyping. Engineers and stakeholders lacked a unified, real-time view of factory operations—creating costly bottlenecks between initial equipment design, simulation, and floor execution.
 
-## My role
+## The Strategic Goal
+Integrate Digital twin with NVIDIA Omniverse to digitize the client’s end-to-end operations. The objective was to automate the creation and delivery of USD and simulation-ready automation equipment in real time—enabling rapid, high-detail prototyping and elevating decision-making across every stage of the project lifecycle.
 
-- Designer for digital AI and XR experience in a project for including 3D digital twins, robotics, simulation and spatial computing for Industrial Manufacturing client.
+## The Goal
+Redefine the future of custom automation by creating a fully digital, simulation-ready ecosystem that not only streamlines the design and build process, but also paves the way for an entirely new era of custom manufacturing solutions 
 
-- The role involved creation/design of user experience for new features, discovery of new capabilities such as use of computer vision, Gaussian splatting, etc
+## Scope & Leadership (My Role)
 
-- Strong facilitation skills to identify new innovation opportunities and experience blueprints
+Operating at the intersection of industrial engineering and emerging tech, I owned the end-to-end human-computer interaction across the platform:
 
-- AI Experience design, human computer interaction, Voice User Interface design, Design of new features and dashboards for custom connectors and applications on Web, Desktop App, Mobile and XR. 
+- Experience Blueprinting & Discovery: Facilitated cross-functional innovation workshops with engineers, AI architects, and client stakeholders to map complex industrial workflows and define the foundational experience blueprint.
+
+- Multi-Platform Systems Design: Architected a cohesive UX across Web, Desktop, Mobile, and XR—designing custom connector workflows and real-time operational dashboards that translate dense telemetry into actionable insights.
+
+- Zero-to-One Emerging Tech UX: Defined interaction patterns where no standard conventions existed, translating computer vision and Gaussian splatting outputs into intuitive visual interfaces for spatial validation.
+
+- Multimodal & Voice Interaction (VUI): Designed conversational AI and voice-driven workflows to enable hands-free operation and rapid querying within complex 3D simulation environments.
 
